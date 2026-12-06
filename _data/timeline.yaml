@@ -1,24 +1,24 @@
 # Homepage timeline sections, in display order.
-- id: publication
-  title: Papers & Books
-
 - id: talk
   title: Talks, Panels & Press
 
 - id: award
   title: Awards & Recognition
 
+- id: publication
+  title: Papers & Books
+
 - id: review
   title: Reviewing
-
-- id: judging
-  title: Judging
 
 - id: service
   title: Service & Leadership
 
 - id: project
   title: Open Source
+
+- id: judging
+  title: Judging
 
 - id: career
   title: Career
