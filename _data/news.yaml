@@ -48,7 +48,17 @@
   category: service
   description: Appointed as Brand Ambassador at <a href="https://www.amd.com/en.html">AMD</a>
 
+- year: 2026
+  year-extra: October
+  category: award
+  description: Recipient of the <a href="https://www.amd.com/en.html">AMD</a> Culture Award
+
 #-------------------------------------------- September  ------------------------------------------------------------------------------------------------------------------------------------------------------
+
+- year: 2026
+  year-extra: September
+  category: award
+  description: Recipient of the <a href="https://www.amd.com/en.html">AMD</a> Spotlight Award
 
 - year: 2026
   year-extra: September
@@ -69,6 +79,11 @@
 
 - year: 2026
   year-extra: July
+  category: award
+  description: Recipient of the <a href="https://www.amd.com/en.html">AMD</a> Spotlight Award
+
+- year: 2026
+  year-extra: July
   category: review
   description: Reviewer at <a href="https://www.scipy2026.scipy.org/"> SciPy 2026 </a>
 
@@ -78,6 +93,11 @@
   description: Reviewer at  <a href="https://2026.midl.io/"> Medical Imaging with Deep Learning (MIDL 2026) </a>
 
 #-------------------------------------------- June  ------------------------------------------------------------------------------------------------------------------------------------------------------
+
+- year: 2026
+  year-extra: June
+  category: award
+  description: Recipient of the <a href="https://www.amd.com/en.html">AMD</a> Spotlight Award
 
 - year: 2026
   year-extra: June
