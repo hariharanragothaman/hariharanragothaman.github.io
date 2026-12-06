@@ -63,9 +63,23 @@ jsarr:
 {% for section in site.data.timeline %}
 <h2 id="{{ section.id }}" class="timeline-section">{{ section.title }}</h2>
 {% assign items = site.data.news | where: "category", section.id %}
+{% if section.id == "award" %}
+{% for news in items %}
+{% unless news.group == "employer" %}
+{% include news.html news=news %}
+{% endunless %}
+{% endfor %}
+<h3 class="timeline-subsection">At AMD, athenahealth, and Bose</h3>
+{% for news in items %}
+{% if news.group == "employer" %}
+{% include news.html news=news %}
+{% endif %}
+{% endfor %}
+{% else %}
 {% for news in items %}
 {% include news.html news=news %}
 {% endfor %}
+{% endif %}
 {% endfor %}
 
 

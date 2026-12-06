@@ -2,6 +2,7 @@
 # For Papers - 'month' is when the conference happened for conferences | For Journals when it was accepted.
 # For other events 'month' is exactly when the event occured.
 # category is the homepage timeline: publication, talk, award, review, judging, service, project, career.
+# award items with group: employer render under "At AMD, athenahealth, and Bose".
 
 #-------------------------------------------- August  ------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -51,6 +52,7 @@
 - year: 2026
   year-extra: October
   category: award
+  group: employer
   description: Recipient of the <a href="https://www.amd.com/en.html">AMD</a> Culture Award
 
 #-------------------------------------------- September  ------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -58,6 +60,7 @@
 - year: 2026
   year-extra: September
   category: award
+  group: employer
   description: Recipient of the <a href="https://www.amd.com/en.html">AMD</a> Spotlight Award
 
 - year: 2026
@@ -80,6 +83,7 @@
 - year: 2026
   year-extra: July
   category: award
+  group: employer
   description: Recipient of the <a href="https://www.amd.com/en.html">AMD</a> Spotlight Award
 
 - year: 2026
@@ -97,6 +101,7 @@
 - year: 2026
   year-extra: June
   category: award
+  group: employer
   description: Recipient of the <a href="https://www.amd.com/en.html">AMD</a> Spotlight Award
 
 - year: 2026
@@ -717,6 +722,7 @@
 - year: 2022
   year-extra: November
   category: award
+  group: employer
   description: Awarded the athenahealth Foundational Service Hall of Fame - Impact Award
 
 - year: 2022
@@ -728,6 +734,7 @@
 - year: 2021
   year-extra: March
   category: award
+  group: employer
   description: Awarded the Spot Bonus at athenahealth
 
 #-------------------------------------------- 2020 --------------------------------------------------------------------
@@ -740,6 +747,7 @@
 - year: 2020
   year-extra: July
   category: award
+  group: employer
   description: Bose Corporation 'Excellent' Award for presenting at Building Block Buffet Conference.
 
 - year: 2019
@@ -767,6 +775,7 @@
 - year: 2019
   year-extra: January
   category: award
+  group: employer
   description: Bose Corporation Exceptional Award for technical contributions and business impact.
 
 #-------------------------------------------- 2018 --------------------------------------------------------------------
@@ -789,6 +798,7 @@
 - year: 2016
   year-extra: November
   category: award
+  group: employer
   description: Bose Corporation Exceptional Award for technical contributions and business impact.
 
 - year: 2016
