@@ -1,6 +1,6 @@
 <div class="cv-social-link" style="display: flex">
 	<div class="cv-social-link-icon-wrapper">
-		<a href="{{ link.url }}"><i class="{{ link.class }}" style="color: {{ link.color }}"></i></a>
+		<a href="{{ link.url }}">{% if link.icon %}<span class="brand-svg-wrap {{ link.icon }}" style="color: {{ link.color }}" aria-hidden="true">{% if link.icon == "codeforces" %}{% include icons/codeforces.svg %}{% elsif link.icon == "leetcode" %}{% include icons/leetcode.svg %}{% elsif link.icon == "atcoder" %}{% include icons/atcoder.svg %}{% endif %}</span>{% else %}<i class="{{ link.class }}" style="color: {{ link.color }}"></i>{% endif %}</a>
 	</div>
 	<div class="cv-social-link-text-wrapper">
 		<a href="{{ link.url }}">{{ link.description }}</a>
