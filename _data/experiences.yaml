@@ -3,7 +3,7 @@
   position: Member of Technical Staff
   group: "Enterprise Server Validation, Compute and Enterprise AI (CEAI)"
   year: "Jan 2025 - Present"
-  description: ""
+  description: "I lead U.S. validation for AMD's next-generation EPYC and AI data center platforms. To support validation tooling at scale, I designed and built production microservices in Go, Python, and Java that serve 1M+ requests. I am also building an inventory and system management system used across the company for post-silicon validation. I led development of PRISM AI, a suite of AI tools for validation (a conversational agent, log intelligence, automated triage, and forecasting), to address slow, manual triage of validation failures. I built the team's CI/CD pipelines to replace manual deployments, and I represent AMD externally as a Brand Ambassador at conferences, events, and universities."
   type: industry
 
 - institution: Bain Capital
