@@ -151,3 +151,18 @@ $cv-icon-aspect-ratio: 1.33;
 		grid-template-columns: repeat(1, 1fr);
 	}
 }
+
+.timeline-jump {
+	font-size: 0.9rem;
+	line-height: 1.7;
+}
+
+.timeline-jump a {
+	white-space: nowrap;
+}
+
+.timeline-section {
+	font-size: 1.35rem;
+	margin-top: 1.75rem;
+	margin-bottom: 0.35rem;
+}

@@ -53,8 +53,19 @@ jsarr:
 </div>
 
 # Timeline
-{% for news in site.data.news %}
+
+<p class="timeline-jump">
+{% for section in site.data.timeline %}
+<a href="#{{ section.id }}">{{ section.title }}</a>{% unless forloop.last %} · {% endunless %}
+{% endfor %}
+</p>
+
+{% for section in site.data.timeline %}
+<h2 id="{{ section.id }}" class="timeline-section">{{ section.title }}</h2>
+{% assign items = site.data.news | where: "category", section.id %}
+{% for news in items %}
 {% include news.html news=news %}
+{% endfor %}
 {% endfor %}
 
 

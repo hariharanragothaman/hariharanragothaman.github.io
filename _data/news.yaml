@@ -1,135 +1,164 @@
 # For Reviewing - 'month' is when the event o(or) conference happened.
 # For Papers - 'month' is when the conference happened for conferences | For Journals when it was accepted.
 # For other events 'month' is exactly when the event occured.
+# category is the homepage timeline: publication, talk, award, review, judging, service, project, career.
 
 #-------------------------------------------- August  ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - year: 2027
   year-extra: August
+  category: review
   description: Technical Reviewer at <a href="https://kdd2027.kdd.org/datasets-and-benchmarks-track-call-for-papers/">KDD 2027 - Datasets and Benchmarks Track Cycle 1</a>
 
 #-------------------------------------------- July  ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - year: 2027
   year-extra: July
+  category: review
   description: Technical Reviewer at <a href="https://icml.cc/Conferences/2027">ICML 2027</a>
 
 #-------------------------------------------- December  ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - year: 2026
   year-extra: December
+  category: review
   description: Technical Program Committee Member at <a href="https://neurips.cc/"> NeurIPS 2026 </a>
 
 - year: 2026
   year-extra: December
+  category: talk
   description: Speaker at AMD DevOps World Conference (Americas, Asia, China)
 
 #-------------------------------------------- November  ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - year: 2026
   year-extra: November
+  category: judging
   description: Judge at <a href="https://solve.mit.edu/">MIT Solve 2026</a>
 
 - year: 2026
   year-extra: November
+  category: review
   description: Reviewer at <a href="https://www.sciencedirect.com/journal/journal-of-information-security-and-applications"> Journal of Information Security and Applications (Elsevier Journal) </a>
 
 #-------------------------------------------- October  ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - year: 2026
   year-extra: October
+  category: service
   description: Appointed as Brand Ambassador at <a href="https://www.amd.com/en.html">AMD</a>
 
 #-------------------------------------------- September  ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - year: 2026
   year-extra: September
+  category: review
   description: Panel Member at  <a href="https://www.nsf.gov/"> U.S National Science Foundation </a>
 
 - year: 2026
   year-extra: September
+  category: service
   description: Larson Co-Lead for <a href="https://www.linkedin.com/company/ieee-cs-syp-awards-engagement-program/posts/">IEEE SYP Awards and Engagement Program</a>
 
 - year: 2026
   year-extra: September
+  category: service
   description: Technical Member at <a href="https://cd.foundation/cybersecurity/">CI/CD Cybersecurity SIG</a>
 
 #-------------------------------------------- April  ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - year: 2026
   year-extra: July
+  category: review
   description: Reviewer at <a href="https://www.scipy2026.scipy.org/"> SciPy 2026 </a>
 
 - year: 2026
   year-extra: July
+  category: review
   description: Reviewer at  <a href="https://2026.midl.io/"> Medical Imaging with Deep Learning (MIDL 2026) </a>
 
 #-------------------------------------------- June  ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - year: 2026
   year-extra: June
+  category: project
   description: Published <a href="https://github.com/hariharanragothaman/dockpulse">DockPulse</a>, a Container Resource Profiler & Right-Sizer for Docker, as a package on <a href="https://hub.docker.com/repository/docker/hariharanragothaman/dockpulse/general">Docker Hub</a> and <a href="https://pypi.org/project/dockpulse/">PyPI</a> — reaching <a href="https://pypistats.org/packages/dockpulse">70,000+ downloads/month</a>
 
 - year: 2026
   year-extra: April
+  category: review
   description: Reviewer at <a href="https://www2026.thewebconf.org/"> The ACM Web Conference 2026 Industry Track </a>
 
 - year: 2026
   year-extra: April
+  category: talk
   description: "Featured in <a href=\"https://www.computer.org/publications/tech-news/insider-membership-news/top-30-rogothaman\">Computing's Top 30: Insider Interview</a> by IEEE Computer Society"
 
 - year: 2026
   year-extra: March
+  category: project
   description: Started building <a href="https://github.com/hariharanragothaman/dockpulse">DockPulse</a>, a Container Resource Profiler & Right-Sizer for Docker
 
 - year: 2026
   year-extra: March
+  category: award
   description: <a href="https://builder.aws.com/community/community-builders">AWS Community Builder</a> (Security) — Recognized for contributions in AWS Security.
 
 - year: 2026
   year-extra: February
+  category: review
   description: Panel Member at  <a href="https://www.nsf.gov/"> U.S National Science Foundation </a>
 
 - year: 2026
   year-extra: February
+  category: review
   description: Program Committee Member at  <a href="https://bialign-workshop.github.io/2026/"> CHI Workshop on Human AI Interaction Alignment </a>
 
 - year: 2026
   year-extra: January
+  category: review
   description: Reviewer at  <a href="https://www.sciencedirect.com/journal/pattern-recognition"> Pattern Recognition (Elsevier Journal) </a>
 
 - year: 2026
   year-extra: January
+  category: review
   description: Reviewer at  <a href="https://www.sciencedirect.com/journal/computers-and-electrical-engineering"> Computer & Electrical Engineering (Elsevier Journal) </a>
 
 - year: 2026
   year-extra: January
+  category: service
   description: Selected as ISA Technical Assembly - Subject Matter Expert at <a href="https://www.isa.org/standards-and-publications/isa-standards"> ISA Standards </a>
 
 - year: 2026
   year-extra: January
+  category: judging
   description: Judge at <a href="https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/"> GenAI for Good Challenge </a>
 
 - year: 2026
   year-extra: January
+  category: service
   description: Member at <a href="https://cloudsecurityalliance.org/research/working-groups/zero-trust#"> Zero Trust Working Group, Applications & Data - Cloud Security Alliance </a>
 
 #-------------------------------------------- December  ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - year: 2025
   year-extra: December
+  category: award
   description: Recipient of <a href="https://www.computer.org/publications/tech-news/insider-membership-news/top-30-early-career-professionals-2025"> Top 30 Early Career Professionals Award</a> by IEEE Computer Society
 
 - year: 2025
   year-extra: December
+  category: review
   description: Reviewer at  <a href="https://neurips.cc/Conferences/2025"> NeurIPS 2025 (Position Paper) </a>
 
 - year: 2025
   year-extra: December
+  category: review
   description: Reviewer at  <a href="https://berts-workshop.github.io/"> BERT^2S Workshop - NeurIPS 2025 </a>
 
 - year: 2025
   year-extra: December
+  category: review
   description: Reviewer at  <a href="https://icis2025.aisconferences.org/"> ICIS 2025 </a>
 
 #-------------------------------------------- November  ------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -139,232 +168,286 @@
 
 - year: 2025
   year-extra: October
+  category: talk
   description: Invited Technical Speaker at  <a href="https://www.rtc-conference.com/2025/"> Real Time Communications Conference, Illinois Tech </a>
 
 - year: 2025
   year-extra: October
+  category: review
   description: Reviewer at <a href="https://www.sciencedirect.com/journal/neurocomputing"> Neurocomputing (Elsevier Journal) </a>
 
 #-------------------------------------------- September  ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - year: 2025
   year-extra: September
+  category: talk
   description: Featured and Interviewed at  <a href="https://techstrong.tv/videos/jfrog-swampup-2025/hariharan-ragothaman-architecting-a-unified-deployment-pipeline-for-speed-security-and-compliance-swampup-2025"> TechStrong TV </a>
 
 - year: 2025
   year-extra: September
+  category: talk
   description: Invited Technical Speaker at  <a href="https://swampup.jfrog.com/featured-speakers/"> JFrog SwampUp 2025 </a>
 
 - year: 2025
   year-extra: September
+  category: talk
   description: Invited Panel Speaker (Leadership Track) at  <a href="https://www.red-gate.com/hub/events/redgate-summit-2025-dallas#speakers"> RedGate Summit 2025 </a>
 
 
 - year: 2025
   year-extra: September
+  category: publication
   description: Published <a href="https://www.amazon.com/Implementing-Identity-Management-GCP-Challenges/dp/B0F9XV4JR3?ref_=ast_author_mpb"> Book </a> on Identity Management on GCP Cloud
 
 - year: 2025
   year-extra: September
+  category: review
   description: Reviewer at <a href="https://www.sciencedirect.com/journal/isa-transactions"> ISA Transactions (Elsevier Journal) </a>
 
 - year: 2025
   year-extra: September
+  category: review
   description: Reviewer at <a href="https://www.sciencedirect.com/journal/software-impacts"> Software Impacts (Elsevier Journal) </a>
 
 #-------------------------------------------- August  ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - year: 2025
   year-extra: August
+  category: review
   description: Reviewer at <a href="https://2025.ijcai.org/">IJCAI 2025</a>
 
 - year: 2025
   year-extra: August
+  category: review
   description: <a href="https://kdd2025.kdd.org/applied-data-science-ads-track-program-committee/">Reviewer</a> at <a href="https://kdd2025.kdd.org/">31st SIGKDD Conference on Knowledge Discovery and Data Mining</a>
 
 - year: 2025
   year-extra: August
+  category: review
   description: Reviewer at <a href="https://ftkee.umpsa.edu.my/index.php/en/news-event/ieee-8th-international-conference-on-electrical-control-and-computer-engineering-inecce-2025">InECCE 2025</a>
 
 - year: 2025
   year-extra: August
+  category: talk
   description: Invited Technical Speaker at <a href="https://resources.sei.cmu.edu/news-events/events/secure-software-by-design/">Secure Software by Design 2025 </a>
 
 - year: 2025
   year-extra: August
+  category: review
   description: Reviewer at <a href="https://www.isci.asia/">ISCI 2025</a>
 
 - year: 2025
   year-extra: August
+  category: talk
   description: Invited Technical Speaker at <a href="https://www.meetup.com/elastic-new-york-city-user-group/events/310082602//">PyData NYC </a>
 
 - year: 2025
   year-extra: August
+  category: judging
   description: Judge at <a href="https://gbsn.org/opportunities/entrepreneurship-world-cup/"> Entrepreneur World Cup </a>
 
 #-------------------------------------------- July  ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - year: 2025
   year-extra: July
+  category: service
   description: Selected as <a href="https://ieeeday.org/ambassadors-2025">IEEE Day Ambassador 2025 </a>
 
 - year: 2025
   year-extra: July
+  category: talk
   description: Featured in TestGuild Devops Toolchain Podcast at <a href="https://open.spotify.com/episode/4yplkd6XbmU0A8PUlrMDYE?si=e364f05405d24e73">Spotify</a>, <a href="https://www.amazon.com/dp/B08JJT9MJ4?ref=cm_sw_r_cp_ud_dp_BGQ7MS50ARPZ62Z16KTV&ref_=cm_sw_r_cp_ud_dp_BGQ7MS50ARPZ62Z16KTV&social_share=cm_sw_r_cp_ud_dp_BGQ7MS50ARPZ62Z16KTV">Amazon</a> <a href="https://podcasts.apple.com/us/podcast/ai-iot-and-the-future-of/id1478816027?i=1000716548014">Apple </a> <a href="https://www.youtube.com/watch?v=tlRdrqWABQk"> Youtube </a>
 
 - year: 2025
   year-extra: July
+  category: review
   description: Reviewer at <a href="https://2025.ijcnn.org/">IJCNN 2025</a>
 
 - year: 2025
   year-extra: July
+  category: review
   description: Reviewer at <a href="https://2025.midl.io/">MIDL 2025</a>
 
 - year: 2025
   year-extra: July
+  category: review
   description: Reviewer at <a href="https://www.uio.no/ritmo/english/news-and-events/events/conferences/2025/sysmus25/">SysMus25</a>
 
 #-------------------------------------------- June  ------------------------------------------------------------------------------------------------------------------------------------------------------
 - year: 2025
   year-extra: June
+  category: talk
   description: Invited Technical Speaker at <a href="https://circle.cloudsecurityalliance.org/viewdocument/recording-zero-trust-at-the-api-la?CommunityKey=76100168-bb90-4ba9-ae5f-31c9264d05c1&tab=librarydocuments/">Cloud Security Alliance - Zero Trust Committee</a>
 
 - year: 2025
   year-extra: June
+  category: service
   description: Appointed as Ambassador at <a href="https://www.red-gate.com/hub/community/ambassadors/ambassador/Hariharan-Ragothaman/"> RedGate</a>
 
 - year: 2025
   year-extra: June
+  category: service
   description: Technical Committee Member at <a href="https://ieee-dataport.org/"> IEEE Data Port Site Enhancement Sub Committee </a>
 
 - year: 2025
   year-extra: June
+  category: talk
   description: Invited Technical Speaker at <a href="https://www.meetup.com/acm-austin/events/307909138/">ACM Austin - Lightning Talks</a>
 
 - year: 2025
   year-extra: June
+  category: service
   description: Technical Committee Member at <a href="https://ieeeusa.org/committees/aipc/#:~:text=The%20committee%20meets%20as%20needed,efforts%20within%20the%20United%20States."> IEEE Government Relations AI Policy Committee </a>
 
 - year: 2025
   year-extra: June
+  category: publication
   description: <a href="https://ieeexplore.ieee.org/document/11103697">Paper</a> accepted at <a href="https://eit-conference.org/eit2025/">EIT 2025</a>
 
 - year: 2025
   year-extra: June
+  category: review
   description: Reviewer and Program Chair at <a href="https://chil.ahli.cc/">CHIL 2025</a>
 
 - year: 2025
   year-extra: June
+  category: review
   description: Reviewer and Program Chair at <a href="https://www.immersivelrn.org/ilrn2025/organizing-committee/">iLRN 2025</a>
 
 #-------------------------------------------- May  -------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - year: 2025
   year-extra: May
+  category: publication
   description: <a href="https://ieeexplore.ieee.org/document/11050593">Paper</a> accepted at <a href="https://cai.ieee.org/2025/">CAI 2025</a>
 
 - year: 2025
   year-extra: May
+  category: award
   description: Honored with prestigious <a href="https://x.com/miliefsky/status/1920114663351595197">Annual Global InfoSec Award</a> at <a href="https://www.rsaconference.com/usa">RSA 2025</a>
 
 - year: 2025
   year-extra: May
+  category: publication
   description: <a href="https://hackernoon.com/nimbusnet-building-a-highperformance-echo-and-chat-server-across-boostasio-and-io_uring">Article</a> accepted at HackerNoon
 
 - year: 2025
   year-extra: May
+  category: talk
   description: Invited Technical Speaker at AMD DevOps World 2025
 
 - year: 2025
   year-extra: May
+  category: award
   description: Inducted as Full Member at <a href="https://www.sigmaxi.org/">Sigma Xi Honor Society</a>
 
 - year: 2025
   year-extra: May
+  category: review
   description: Reviewer at <a href="https://www.iscaie.org/">ISCAIE 2025</a>
 
 #-------------------------------------------- April  --------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - year: 2025
   year-extra: April
+  category: award
   description: Recognized as Fellow at <a href="https://www.iicspa.org/">IICSPA</a>
 
 - year: 2025
   year-extra: April
+  category: service
   description: Committee Member at <a href="https://ieeeusa.org/committees/rdpc/"> IEEE USA Government Relations R&D Policy Committee</a>
 
 - year: 2025
   year-extra: April
+  category: publication
   description: <a href="https://doi.org/10.4018/979-8-3373-1370-2.ch010"> Book Chapter</a> accepted at IGI Global Publishing
 
 - year: 2025
   year-extra: April
+  category: review
   description: Reviewer at <a href="https://fm-wild-community.github.io/">ICLR 2025 FM-Wild Workshop</a>
 
 - year: 2025
   year-extra: April
+  category: review
   description: Reviewer at <a href="https://delta-workshop.github.io/#home">ICLR 2025 DeLTa Workshop</a>
 
 - year: 2025
   year-extra: April
+  category: talk
   description: Invited Technical Speaker at <a href="https://basconf.org/">Boston Application Security Conference (BASC 2025), OWASP Foundation</a> - <a href="https://www.youtube.com/watch?v=Edky-9GsZOk">Youtube Link</a>
 
 
 - year: 2025
   year-extra: April
+  category: review
   description: Technical Program Chair & Reviewer at <a href="https://2025.ieee-educon.org/">IEEE EDUCON 2025</a>
 
 - year: 2025
   year-extra: April
+  category: talk
   description: Invited Keynote Speaker at <a href="https://www.citrushack.com/">CitrusHack 2025</a>
 
 #-------------------------------------------- March  ------------------------------------------------------------------------------------------------------------------------------------------------------
 - year: 2025
   year-extra: March
+  category: service
   description: Mentor at <a href="https://www.acp-usa.org/">ACP Veterans Mentorship Program</a>
 
 - year: 2025
   year-extra: March
+  category: review
   description: Reviewer at <a href="https://www.sciencedirect.com/journal/softwarex">Software X (Elsevier Journal) </a>
 
 - year: 2025
   year-extra: March
+  category: service
   description: Selected as Mentor at <a href="https://www.computer.org/communities/micro-mentoring">IEEE CS SYP Micro Mentoring Initiative - Cohort1</a>
 
 - year: 2025
   year-extra: March
+  category: award
   description: Won  <a href="https://cybersecurity-excellence-awards.com/candidates/hariharan-ragothaman-2025/">Cybersecurity Professional of the Year Award</a>
 
 - year: 2025
   year-extra: March
+  category: award
   description: Won Best Presenter Award for <a href="https://ieeexplore.ieee.org/document/11058483">Paper</a> at <a href="https://icict.org/">ICICT 2025</a>
 
 - year: 2025
   year-extra: March
+  category: publication
   description: <a href="https://ieeexplore.ieee.org/document/11058483">Paper</a> accepted at <a href="https://icict.org/">ICICT 2025</a>
 
 - year: 2025
   year-extra: March
+  category: publication
   description: <a href="https://ieeexplore.ieee.org/document/11058500">Paper</a> accepted at <a href="https://icict.org/">ICICT 2025</a>
 
 - year: 2025
   year-extra: March
+  category: review
   description: Program Committee Member & Mentor at <a href="https://aaai.org/conference/aaai/aaai-25/aaai-25-uc-call/">AAAI-UC 2025</a>
 
 - year: 2025
   year-extra: March
+  category: publication
   description: <a href="https://ieeexplore.ieee.org/document/11011761">Paper</a> accepted at <a href="https://conferences.ieee.org/conferences_events/conferences/conferencedetails/65575">ICDSAAI 2025</a>
 
 - year: 2025
   year-extra: March
+  category: review
   description: Program Committee Member & Reviewer at <a href="https://www.isa.org/membership/students/scholarships">2025 Scholarship Selection Committee</a>
 
 - year: 2025
   year-extra: March
+  category: review
   description: Distinguished Reviewer at <a href="https://conference.poornima.edu.in/icscis/committee.html">ICSCIS 2025</a>
 
 - year: 2025
   year-extra: March
+  category: service
   description: International Technical Committee Member at <a href="https://vjec.ac.in/icmracc/committees/technical-committee/">ICMRACC 2025</a>
 
 
@@ -372,76 +455,94 @@
 
 - year: 2025
   year-extra: February
+  category: service
   description: Appointed as Ambassador at <a href="https://www.peoplecert.org/browse-certifications/devops"> DevOps Institute</a>
 
 - year: 2025
   year-extra: February
+  category: publication
   description: <a href="https://ieeexplore.ieee.org/document/1113731">Paper</a> accepted at <a href="https://satcconf.com/"> SaTC-2025</a>
 
 - year: 2025
   year-extra: February
+  category: talk
   description: Invited Technical Speaker at <a href="https://www.conf42.com/Python_2025_Hariharan_Ragothaman_cpp_python_workloads">Conf42 Python 2025</a>
 
 - year: 2025
   year-extra: February
+  category: review
   description: Reviewer at <a href="https://vitbhopal.ac.in/health-hackathon/">VIT-JHU Health Hackathon</a>
 
 - year: 2025
   year-extra: February
+  category: review
   description: Reviewer at <a href="https://sites.google.com/view/asprg-cspa/home">CSPA 2025</a>
 
 - year: 2025
   year-extra: February
+  category: talk
   description: Invited Technical Speaker at <a href="https://events.vtools.ieee.org/m/463744">IEEE Orange County Computer Society (OCCS)</a>
 
 - year: 2025
   year-extra: February
+  category: award
   description: <a href="https://ieeexplore.ieee.org/abstract/document/10848877">Paper</a> won Best Paper Award at <a href="https://ieeexplore.ieee.org/xpl/conhome/10848546/proceeding">ICAIC-2025</a>
 
 - year: 2025
   year-extra: February
+  category: publication
   description: <a href="https://ieeexplore.ieee.org/abstract/document/10849302">Paper</a> accepted into 4th IEEE International Conference on AI in Cybersecurity (ICAIC)
 
 - year: 2025
   year-extra: February
+  category: publication
   description: <a href="https://ieeexplore.ieee.org/abstract/document/10848877">Paper</a> accepted into 4th IEEE International Conference on AI in Cybersecurity (ICAIC)
 
 - year: 2025
   year-extra: February
+  category: review
   description: Reviewer at <a href="https://fast25ae.usenix.hotcrp.com/users/pc">23rd USENIX Conference on File and Storage Technologies (FAST '25)</a>
 
 - year: 2025
   year-extra: February
+  category: review
   description: Reviewer at <a href="https://www.bmu.edu.in/eis-conference2025/index.html">Entrepreneurship, Innovation and Society Conference, EIS 3.0</a>
 
 #-------------------------------------------- January --------------------------------------------------------------------
 
 - year: 2025
   year-extra: January
+  category: judging
   description: Judge at <a href="https://www.sscs-arduino-contest.com/our-team">IEEE Solid State Circuit Society (SSCS) Arduino Contest</a>
 
 - year: 2025
   year-extra: January
+  category: judging
   description: Judge at <a href="https://www.computer.org/publications/tech-news/insider-membership-news/top-30-early-career-professionals-2024-honorees"> IEEE Computer Society - Early Career Professionals Awards</a>
 
 - year: 2025
   year-extra: January
+  category: talk
   description: Invited Technical Speaker at <a href="https://www.conf42.com/DevOps_2025_Hariharan_Ragothaman_deployments_governance_securely">Conf42 DevOps 2025</a>
 
 - year: 2025
   year-extra: January
+  category: review
   description: Reviewer at <a href="https://www.igi-global.com/">IGI Global Publishing</a>
 
 - year: 2025
   year-extra: January
+  category: judging
   description: Judge at <a href="https://www.usaeop.com/">Army Educational Outreach Program (AEOP)</a>
 
 - year: 2025
   year-extra: January
+  category: judging
   description: Judge at <a href="https://www.mitrealityhack.com/about">MIT Reality Hack</a>
 
 - year: 2025
   year-extra: January
+  category: career
   description: Member of Technical Staff at <a href="https://www.amd.com/en.html">Advanced Micro Devices, Inc </a>
 
 
@@ -451,27 +552,33 @@
 
 - year: 2024
   year-extra: December
+  category: publication
   description: <a href="https://eudoxuspress.com/index.php/pub/article/view/1569/1000">Paper</a> accepted into Journal of Computational Analysis and Applications
 
 - year: 2024
   year-extra: December
+  category: award
   description: Elevated to Senior Member in IEEE
 
 - year: 2024
   year-extra: December
+  category: award
   description: Awarded AI-Driven DevSecOps Excellence Award at <a href="https://icmr-iitm.com/awards.html">ICMR 2024</a>
 
 
 - year: 2024
   year-extra: December
+  category: talk
   description: Invited Keynote Speaker & Technical Session Chair at <a href="https://www.linkedin.com/feed/update/urn:li:activity:7265642701260242946/">ARIAA 2024</a>
 
 - year: 2024
   year-extra: December
+  category: talk
   description: Invited Keynote Speaker and Technical Steering Member at <a href="https://icmr-iitm.com/speakers.html">ICMR 2024</a>
 
 - year: 2024
   year-extra: November
+  category: review
   description: Reviewer at <a href="https://ants2024.ieee-ants.org/">IEEE ANTS, IIT Guwahati</a>
 
 
@@ -479,79 +586,97 @@
 
 - year: 2024
   year-extra: November
+  category: publication
   description: <a href="https://ieeexplore.ieee.org/document/10859822">Paper</a> accepted into 2nd IEEE International Conference on Electrical Engineering, Computer and Information Technology (ICEECIT)
 
 - year: 2024
   year-extra: November
+  category: review
   description: Reviewer at <a href="https://vitbhopal.ac.in/icdcc2024/">ICDCC 2024</a>
 
 - year: 2024
   year-extra: November
+  category: review
   description: Reviewer at <a href="https://www.cuchd.in/conference/itids-2024//">ITIDS 2024</a>
 
 
 - year: 2024
   year-extra: November
+  category: judging
   description: Judge at <a href="https://hackutd.co/">HackUTD</a> and <a href="https://www.hackrpi.com/">HackRPI</a>
 
 - year: 2024
   year-extra: November
+  category: review
   description: Reviewer at <a href="https://safegenaiworkshop.github.io/">Safe Generative AI Workshop @ NeurIPS 2024</a>
 
 - year: 2024
   year-extra: November
+  category: review
   description: Reviewer at <a href="https://neuralcompression.github.io/workshop24">Machine Learning and Compression Workshop @ NeurIPS 2024</a>
 
 - year: 2024
   year-extra: November
+  category: review
   description: Reviewer at <a href="http://ieeesilcon.org.in/">2024 IEEE Silchar Subsection Conference, NIT Agartala</a>
 
 #-------------------------------------------- 2024 October -----------------------------------------------------------
 - year: 2024
   year-extra: October
+  category: publication
   description: <a href="https://journal.esrgroups.org/jes/article/view/7210/5288">Paper</a> accepted into Journal of Electrical Systems
 
 - year: 2024
   year-extra: October
+  category: review
   description: Reviewer at <a href="https://ahli.cc/ml4h/">AHLI Machine Learning for Health (ML4H) Symposium</a>
 
 - year: 2024
   year-extra: October
+  category: publication
   description: <a href="https://aircconline.com/ijcga/V14N4/14424ijcga01.pdf">Paper</a> accepted into International Journal of Computer Graphics and Animation.
 
 - year: 2024
   year-extra: October
+  category: review
   description: Reviewer at <a href="https://enconf.akgec.ac.in/">AKGEC 2024</a>
 
 - year: 2024
   year-extra: October
+  category: judging
   description: Judge at <a href="https://hackberkeley.org/">CalHacks11.0</a>
 
 - year: 2024
   year-extra: October
+  category: publication
   description: <a href="https://scrs.in/conference/iccis2024">Paper</a> accepted into 6th International Conference on Communication and Intelligent Systems (ICCIS-2024)
 
 #-------------------------------------------- 2024 September -----------------------------------------------------------
 - year: 2024
   year-extra: September
+  category: project
   description: Published <a href="https://github.com/hariharanragothaman/freeRTOS-visualizer">freeRTOS-visualizer</a>, a Python tool for real-time FreeRTOS task-state visualization over serial, as a package on <a href="https://pypi.org/project/freertos-visualizer/">PyPI</a> — reaching <a href="https://pypistats.org/packages/freertos-visualizer">70,000+ downloads/month</a>
 
 - year: 2024
   year-extra: September
+  category: project
   description: Started building <a href="https://github.com/hariharanragothaman/freeRTOS-visualizer">freeRTOS-visualizer</a>, a Python tool for real-time FreeRTOS task-state visualization over serial
 
 - year: 2024
   year-extra: September
+  category: review
   description: Reviewer at <a href="https://joss.theoj.org/">Journal of Open Source Software</a>
 
 - year: 2024
   year-extra: August
+  category: project
   description: Open-source Contribution at <a href="  https://github.com/CodingChallengesFYI">CodingChallengesFYI</a>
 
 #-------------------------------------------- 2024 --------------------------------------------------------------------
 
 - year: 2024
   year-extra: April
+  category: talk
   description: athenahealth's Tech Modernization(Hybrid Cloud) journey gets featured in <a href="https://aws.amazon.com/podcasts/aws-podcast/663-athenahealth-accelerates-hybrid-cloud-journey-with-aws/?podcast-list-wide.sort-by=item.additionalFields.EpisodeNum&podcast-list-wide.sort-order=desc">Official AWS Podcast</a>
 
 
@@ -559,63 +684,76 @@
 
 - year: 2023
   year-extra: March
+  category: review
   description: Reviewer at <a href="https://cppnorth.ca/">CPPNorth - Canadian C++ Conference</a>
 
 - year: 2023
   year-extra: February
+  category: career
   description: Promoted to Lead Member of Technical Staff (Manager) at athenahealth
 
 #-------------------------------------------- 2022 --------------------------------------------------------------------
 
 - year: 2022
   year-extra: November
+  category: award
   description: Awarded the athenahealth Foundational Service Hall of Fame - Impact Award
 
 - year: 2022
   year-extra: October
+  category: talk
   description: Delivered an Tech-Talk at athenahealth on "Utitlizing Jfrog X-Ray for Secure Deployments at Scale"
 
 #-------------------------------------------- 2021 --------------------------------------------------------------------
 - year: 2021
   year-extra: March
+  category: award
   description: Awarded the Spot Bonus at athenahealth
 
 #-------------------------------------------- 2020 --------------------------------------------------------------------
 
 - year: 2020
   year-extra: September
+  category: career
   description: Senior Member of Technical Staff at <a href="https://www.athenahealth.com/">athenahealth</a> to drive the Tech Modernization.
 
 - year: 2020
   year-extra: July
+  category: award
   description: Bose Corporation 'Excellent' Award for presenting at Building Block Buffet Conference.
 
 - year: 2019
   year-extra: April
+  category: talk
   description: Bose introduces three new pairs of Frames audio sunglasses. Featured at <a href="https://www.theverge.com/2020/9/10/21429753/bose-frames-tenor-soprano-tempo-audio-sunglasses-announced-price">Verge</a>
 
 #-------------------------------------------- 2019 --------------------------------------------------------------------
 
 - year: 2019
   year-extra: December
+  category: career
   description: Promoted to Software Engineer II at Bose Corporation
 
 - year: 2019
   year-extra: April
+  category: talk
   description: Bose EcoSystem Integration with Google Voice Assistant and Alexa Voice Service announced. Featured at <a href="https://www.theverge.com/2019/7/19/20700627/bose-noise-cancelling-headphones-700-redesigned-microphones-review/">Verge</a>, <a href="https://techcrunch.com/2017/09/21/bose-debuts-new-google-assistant-optimized-noise-cancelling-headphones/">TechCrunch</a>
 
 - year: 2019
   year-extra: November
+  category: judging
   description: Judge at <a href="https://joss.theoj.org/">BostonHacks</a>
 
 - year: 2019
   year-extra: January
+  category: award
   description: Bose Corporation Exceptional Award for technical contributions and business impact.
 
 #-------------------------------------------- 2018 --------------------------------------------------------------------
 
 - year: 2018
   year-extra: April
+  category: judging
   description: Judge at <a href="https://s18.hackru.org/">HackRU</a>
 
 #-------------------------------------------- 2017 --------------------------------------------------------------------
@@ -623,32 +761,38 @@
 
 - year: 2017
   year-extra: November
+  category: talk
   description: Invited Technical Speaker at  Bose Technical Conference (BTC-2017)
 
 #-------------------------------------------- 2016 --------------------------------------------------------------------
 
 - year: 2016
   year-extra: November
+  category: award
   description: Bose Corporation Exceptional Award for technical contributions and business impact.
 
 - year: 2016
   year-extra: April
+  category: talk
   description: Bose SoundTouch 10 announced. Featured at <a href="https://www.cnet.com/reviews/bose-soundtouch-10-review/">CNET</a>
 
 #-------------------------------------------- 2015 --------------------------------------------------------------------
 
 - year: 2015
   year-extra: July
+  category: career
   description: Joined Bose Corporation as Software Engineer to build the next generation of wireless speakers, headphones and frames
 
 - year: 2015
   year-extra: July
+  category: talk
   description: Featured in <a href="https://ece.northeastern.edu/community/alumni/">Northeastern Alumni Page</a>
 
 #-------------------------------------------- 2014 --------------------------------------------------------------------
 
 - year: 2014
   year-extra: January
+  category: career
   description: Joined as Research Assistant at Center for Communication and Digital Signal Processing, Northeastern University
 
 #-------------------------------------------- 2013 --------------------------------------------------------------------
@@ -658,38 +802,47 @@
 
 - year: 2012
   year-extra: March
+  category: review
   description: Technical Program Chair for <a href="https://ieeexplore.ieee.org/xpl/conhome/6554178/proceeding">IEEE Business Engineering and Industrial Applications Colloquium (BEIAC-2013)</a>
 
 - year: 2012
   year-extra: March
+  category: talk
   description: Invited Technical Speaker at VIMANTRA 2012, Educator's Day - National Instruments
 
 - year: 2012
   year-extra: March
+  category: award
   description: <a href="https://arxiv.org/pdf/2411.16016">Paper</a> accepted into and won the Best Paper Award at Young Scientist's Convention.
 
 - year: 2012
   year-extra: March
+  category: publication
   description: Paper accepted into Young Scientist's Convention.
 
 - year: 2012
   year-extra: March
+  category: review
   description: Technical Program Chair for <a href="https://ieeexplore.ieee.org/xpl/conhome/6504611/proceeding">International Conference on Electronic Devices, Systems and Applications (ICEDSA-2012))</a>
 
 #-------------------------------------------- 2011 --------------------------------------------------------------------
 
 - year: 2011
   year-extra: December
+  category: career
   description: Promoted as Projects Director at Electrical Technocrats Association (ETA)
 
 - year: 2011
   year-extra: February
+  category: publication
   description: Published <a href="https://drive.google.com/file/d/17yqqKqGs0Y1GxHfd7f48a2r3AFMklKTJ/view?usp=sharing">articles</a> in Electrical Technocrats Association (ETA) newsletter
 
 - year: 2011
   year-extra: May
+  category: career
   description: Joined <a href="https://www.simplelabs.co.in/">Simple Labs</a> for Project Internship Program
 
 - year: 2011
   year-extra: March
+  category: publication
   description:  Paper accepted into Young Scientist's Convention.
