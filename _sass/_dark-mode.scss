@@ -234,6 +234,14 @@ footer {
   color: var(--link-color);
 }
 
+[data-theme="dark"] .brand-svg-wrap.atcoder {
+  color: #e6edf3 !important;
+}
+
+[data-theme="dark"] .brand-svg-wrap.atcoder text {
+  fill: #0d1117;
+}
+
 .parametric-articles {
   border-left-color: var(--border-color);
 }

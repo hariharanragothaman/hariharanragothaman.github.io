@@ -85,6 +85,33 @@
   on-footer: true
   footer-icon-style: fa-lg fab fa-linkedin-in footer-icon
 
+- id: codeforces
+  description: "Codeforces"
+  color: "#1F8ACB"
+  icon: codeforces
+  url: "https://codeforces.com/profile/neofetch"
+  on-homepage: false
+  cv-group: 3
+  on-footer: false
+
+- id: leetcode
+  description: "LeetCode"
+  color: "#FFA116"
+  icon: leetcode
+  url: "https://leetcode.com/u/hariharanragothaman/"
+  on-homepage: false
+  cv-group: 3
+  on-footer: false
+
+- id: atcoder
+  description: "AtCoder"
+  color: "#24292e"
+  icon: atcoder
+  url: "https://atcoder.jp/users/cppygod"
+  on-homepage: false
+  cv-group: 3
+  on-footer: false
+
 #- id: twitter
 #  description: "@saloni_p"
 #  color: "#1da1f2"
